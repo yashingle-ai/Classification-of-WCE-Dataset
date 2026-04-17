@@ -1,4 +1,11 @@
 dataset/
 dataset_undersampled/
 dataset_undersampled_1/
+Dataset/
+dataset_method3_deduplicated/
+dataset_negative_sampling/
+FINAL_BALANCED/
 
+# Exclude assignment notebook from repo
+lab_6_assignment.ipynb
+.venv/
